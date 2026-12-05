@@ -102,4 +102,10 @@ export const mutualLinks = [
     addedAt: '2026-11-24',
     url: 'https://s0u7a.net',
   },
+  {
+    name: 'donneko',
+    author: '丼猫のホームページ',
+    addedAt: '2026-12-05',
+    url: 'https://donneko.net',
+  },
 ]
